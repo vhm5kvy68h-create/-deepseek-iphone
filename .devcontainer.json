@@ -1,0 +1,12 @@
+{
+  "name": "DeepSeek iPhone",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
+  "forwardPorts": [3080],
+  "portsAttributes": {
+    "3080": {
+      "label": "DeepSeek Harness",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postStartCommand": "nohup npx --yes @deepseek-ai/dsh web --no-open > /tmp/deepseek.log 2>&1 </dev/null &"
+}
